@@ -1,9 +1,10 @@
 {
   "name": "n8n-nodes-gleap",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "n8n community nodes for the Gleap API",
   "keywords": [
     "n8n-community",
+    "n8n-community-node-package",
     "n8n-nodes",
     "gleap"
   ],
