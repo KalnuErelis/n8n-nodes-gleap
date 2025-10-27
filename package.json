@@ -1,0 +1,31 @@
+{
+  "name": "n8n-nodes-gleap",
+  "version": "0.1.0",
+  "description": "n8n community nodes for the Gleap API",
+  "keywords": [
+    "n8n-community",
+    "n8n-nodes",
+    "gleap"
+  ],
+  "license": "MIT",
+  "author": "Community",
+  "main": "dist/nodes/Gleap/Gleap.node.js",
+  "types": "dist/nodes/Gleap/Gleap.node.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.7",
+    "n8n-workflow": "^1.115.0",
+    "typescript": "^5.4.4"
+  },
+  "peerDependencies": {
+    "n8n-workflow": ">=1.40.0"
+  },
+  "overrides": {
+    "form-data": "^4.0.4"
+  }
+}
